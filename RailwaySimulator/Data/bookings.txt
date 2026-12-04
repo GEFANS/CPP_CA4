@@ -1,0 +1,149 @@
+RAILWAY SYSTEM - BOOKING RECORDS
+------------------------------------------------------------------------------------------------------------------------------
+PNR       Train No.   Passenger              Age   Gender  Quota             Status       Berth           Fare
+------------------------------------------------------------------------------------------------------------------------------
+100001    12601       Initial Passenger      30    M       General           Confirmed    1             450.00
+100002    12601       Initial Passenger      30    M       General           Confirmed    2             450.00
+100003    12601       Initial Passenger      30    M       General           Confirmed    3             450.00
+100004    12601       Initial Passenger      30    M       General           Confirmed    4             450.00
+100005    12601       Initial Passenger      30    M       General           Confirmed    5             450.00
+100006    12601       Initial Passenger      30    M       General           Confirmed    6             450.00
+100007    12601       Initial Passenger      30    M       General           Confirmed    7             450.00
+100008    12601       Initial Female Pass... 25    F       Ladies            Confirmed    17            450.00
+100009    12601       Initial Female Pass... 25    F       Ladies            Confirmed    18            450.00
+100010    12601       Initial Female Pass... 25    F       Ladies            Confirmed    19            450.00
+100011    12601       Initial Female Pass... 25    F       Ladies            Confirmed    20            450.00
+100012    12601       Initial Female Pass... 25    F       Ladies            Confirmed    21            450.00
+100013    12601       Initial Female Pass... 25    F       Ladies            Confirmed    22            450.00
+100014    12601       Initial Female Pass... 25    F       Ladies            Confirmed    23            450.00
+100015    12601       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    33            450.00
+100016    12601       Initial Passenger      30    M       Tatkal            Confirmed    37            650.00
+100017    12601       Initial Passenger      30    M       Tatkal            Confirmed    38            650.00
+100018    12602       Initial Passenger      30    M       General           Confirmed    1             550.00
+100019    12602       Initial Passenger      30    M       General           Confirmed    2             550.00
+100020    12602       Initial Passenger      30    M       General           Confirmed    3             550.00
+100021    12602       Initial Passenger      30    M       General           Confirmed    4             550.00
+100022    12602       Initial Passenger      30    M       General           Confirmed    5             550.00
+100023    12602       Initial Passenger      30    M       General           Confirmed    6             550.00
+100024    12602       Initial Passenger      30    M       General           Confirmed    7             550.00
+100025    12602       Initial Passenger      30    M       General           Confirmed    8             550.00
+100026    12602       Initial Passenger      30    M       General           Confirmed    9             550.00
+100027    12602       Initial Passenger      30    M       General           Confirmed    10            550.00
+100028    12602       Initial Passenger      30    M       General           Confirmed    11            550.00
+100029    12602       Initial Female Pass... 25    F       Ladies            Confirmed    17            550.00
+100030    12602       Initial Female Pass... 25    F       Ladies            Confirmed    18            550.00
+100031    12602       Initial Female Pass... 25    F       Ladies            Confirmed    19            550.00
+100032    12602       Initial Female Pass... 25    F       Ladies            Confirmed    20            550.00
+100033    12602       Initial Female Pass... 25    F       Ladies            Confirmed    21            550.00
+100034    12602       Initial Female Pass... 25    F       Ladies            Confirmed    22            550.00
+100035    12602       Initial Female Pass... 25    F       Ladies            Confirmed    23            550.00
+100036    12602       Initial Female Pass... 25    F       Ladies            Confirmed    24            550.00
+100037    12602       Initial Female Pass... 25    F       Ladies            Confirmed    25            550.00
+100038    12602       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    33            550.00
+100039    12602       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    34            550.00
+100040    12602       Initial Passenger      30    M       Tatkal            Confirmed    37            750.00
+100041    12602       Initial Passenger      30    M       Tatkal            Confirmed    38            750.00
+100042    12603       Initial Passenger      30    M       General           Confirmed    1             700.00
+100043    12603       Initial Passenger      30    M       General           Confirmed    2             700.00
+100044    12603       Initial Passenger      30    M       General           Confirmed    3             700.00
+100045    12603       Initial Passenger      30    M       General           Confirmed    4             700.00
+100046    12603       Initial Passenger      30    M       General           Confirmed    5             700.00
+100047    12603       Initial Passenger      30    M       General           Confirmed    6             700.00
+100048    12603       Initial Passenger      30    M       General           Confirmed    7             700.00
+100049    12603       Initial Passenger      30    M       General           Confirmed    8             700.00
+100050    12603       Initial Female Pass... 25    F       Ladies            Confirmed    17            700.00
+100051    12603       Initial Female Pass... 25    F       Ladies            Confirmed    18            700.00
+100052    12603       Initial Female Pass... 25    F       Ladies            Confirmed    19            700.00
+100053    12603       Initial Female Pass... 25    F       Ladies            Confirmed    20            700.00
+100054    12603       Initial Female Pass... 25    F       Ladies            Confirmed    21            700.00
+100055    12603       Initial Female Pass... 25    F       Ladies            Confirmed    22            700.00
+100056    12603       Initial Female Pass... 25    F       Ladies            Confirmed    23            700.00
+100057    12603       Initial Female Pass... 25    F       Ladies            Confirmed    24            700.00
+100058    12603       Initial Female Pass... 25    F       Ladies            Confirmed    25            700.00
+100059    12603       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    33            700.00
+100060    12603       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    34            700.00
+100061    12603       Initial Passenger      30    M       Tatkal            Confirmed    37            900.00
+100062    12603       Initial Passenger      30    M       Tatkal            Confirmed    38            900.00
+100063    12604       Initial Passenger      30    M       General           Confirmed    1             900.00
+100064    12604       Initial Passenger      30    M       General           Confirmed    2             900.00
+100065    12604       Initial Passenger      30    M       General           Confirmed    3             900.00
+100066    12604       Initial Passenger      30    M       General           Confirmed    4             900.00
+100067    12604       Initial Passenger      30    M       General           Confirmed    5             900.00
+100068    12604       Initial Passenger      30    M       General           Confirmed    6             900.00
+100069    12604       Initial Passenger      30    M       General           Confirmed    7             900.00
+100070    12604       Initial Passenger      30    M       General           Confirmed    8             900.00
+100071    12604       Initial Passenger      30    M       General           Confirmed    9             900.00
+100072    12604       Initial Passenger      30    M       General           Confirmed    10            900.00
+100073    12604       Initial Passenger      30    M       General           Confirmed    11            900.00
+100074    12604       Initial Female Pass... 25    F       Ladies            Confirmed    17            900.00
+100075    12604       Initial Female Pass... 25    F       Ladies            Confirmed    18            900.00
+100076    12604       Initial Female Pass... 25    F       Ladies            Confirmed    19            900.00
+100077    12604       Initial Female Pass... 25    F       Ladies            Confirmed    20            900.00
+100078    12604       Initial Female Pass... 25    F       Ladies            Confirmed    21            900.00
+100079    12604       Initial Female Pass... 25    F       Ladies            Confirmed    22            900.00
+100080    12604       Initial Female Pass... 25    F       Ladies            Confirmed    23            900.00
+100081    12604       Initial Female Pass... 25    F       Ladies            Confirmed    24            900.00
+100082    12604       Initial Female Pass... 25    F       Ladies            Confirmed    25            900.00
+100083    12604       Initial Female Pass... 25    F       Ladies            Confirmed    26            900.00
+100084    12604       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    33            900.00
+100085    12604       Initial Passenger      30    M       Tatkal            Confirmed    37           1100.00
+100086    12605       Initial Passenger      30    M       General           Confirmed    1             600.00
+100087    12605       Initial Passenger      30    M       General           Confirmed    2             600.00
+100088    12605       Initial Passenger      30    M       General           Confirmed    3             600.00
+100089    12605       Initial Passenger      30    M       General           Confirmed    4             600.00
+100090    12605       Initial Passenger      30    M       General           Confirmed    5             600.00
+100091    12605       Initial Passenger      30    M       General           Confirmed    6             600.00
+100092    12605       Initial Passenger      30    M       General           Confirmed    7             600.00
+100093    12605       Initial Passenger      30    M       General           Confirmed    8             600.00
+100094    12605       Initial Passenger      30    M       General           Confirmed    9             600.00
+100095    12605       Initial Passenger      30    M       General           Confirmed    10            600.00
+100096    12605       Initial Female Pass... 25    F       Ladies            Confirmed    17            600.00
+100097    12605       Initial Female Pass... 25    F       Ladies            Confirmed    18            600.00
+100098    12605       Initial Female Pass... 25    F       Ladies            Confirmed    19            600.00
+100099    12605       Initial Female Pass... 25    F       Ladies            Confirmed    20            600.00
+100100    12605       Initial Female Pass... 25    F       Ladies            Confirmed    21            600.00
+100101    12605       Initial Female Pass... 25    F       Ladies            Confirmed    22            600.00
+100102    12605       Initial Female Pass... 25    F       Ladies            Confirmed    23            600.00
+100103    12605       Initial Female Pass... 25    F       Ladies            Confirmed    24            600.00
+100104    12605       Initial Female Pass... 25    F       Ladies            Confirmed    25            600.00
+100105    12605       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    33            600.00
+100106    12605       Initial Senior Pass... 65    M       Senior Citizen    Confirmed    34            600.00
+100107    12605       Initial Passenger      30    M       Tatkal            Confirmed    37            800.00
+100108    12605       Initial Passenger      30    M       Tatkal            Confirmed    38            800.00
+100109    12601       Initial Passenger      28    M       General           Waitlisted   -             450.00
+100110    12601       Initial Passenger      28    M       General           Waitlisted   -             450.00
+100111    12601       Initial Female Pass... 24    F       Ladies            Waitlisted   -             450.00
+100112    12601       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             450.00
+100113    12601       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             450.00
+100114    12601       Initial Passenger      28    M       Tatkal            Confirmed    39            650.00
+100115    12602       Initial Passenger      28    M       General           Waitlisted   -             550.00
+100116    12602       Initial Passenger      28    M       General           Waitlisted   -             550.00
+100117    12602       Initial Female Pass... 24    F       Ladies            Waitlisted   -             550.00
+100118    12602       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             550.00
+100119    12602       Initial Passenger      28    M       Tatkal            Waitlisted   -             750.00
+100120    12603       Initial Passenger      28    M       General           Waitlisted   -             700.00
+100121    12603       Initial Female Pass... 24    F       Ladies            Waitlisted   -             700.00
+100122    12603       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             700.00
+100123    12603       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             700.00
+100124    12603       Initial Passenger      28    M       Tatkal            Waitlisted   -             900.00
+100125    12603       Initial Passenger      28    M       Tatkal            Waitlisted   -             900.00
+100126    12604       Initial Passenger      28    M       General           Waitlisted   -             900.00
+100127    12604       Initial Female Pass... 24    F       Ladies            Waitlisted   -             900.00
+100128    12604       Initial Female Pass... 24    F       Ladies            Waitlisted   -             900.00
+100129    12604       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             900.00
+100130    12604       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             900.00
+100131    12604       Initial Passenger      28    M       Tatkal            Waitlisted   -            1100.00
+100132    12604       Initial Passenger      28    M       Tatkal            Waitlisted   -            1100.00
+100133    12605       Initial Passenger      28    M       General           Waitlisted   -             600.00
+100134    12605       Initial Female Pass... 24    F       Ladies            Waitlisted   -             600.00
+100135    12605       Initial Senior Pass... 65    M       Senior Citizen    Waitlisted   -             600.00
+100136    12605       Initial Passenger      28    M       Tatkal            Waitlisted   -             800.00
+100137    12601       A                      22    M       Tatkal            Cancelled    -             650.00
+100137    12601       B                      23    F       Tatkal            Cancelled    -             650.00
+100137    12601       C                      23    F       Tatkal            Cancelled    -             650.00
+100137    12601       D                      24    M       Tatkal            Cancelled    -             650.00
+100138    12601       EE                     23    M       Tatkal            Confirmed    40            650.00
+100138    12601       FF                     23    M       Tatkal            Waitlisted   -             650.00
+100138    12601       GG                     22    F       Tatkal            Waitlisted   -             650.00
+100138    12601       HH                     23    M       Tatkal            Waitlisted   -             650.00
+------------------------------------------------------------------------------------------------------------------------------

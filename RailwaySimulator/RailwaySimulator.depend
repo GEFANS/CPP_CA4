@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1796031927 source:c:\users\user\documents\lpu\labs\codeblocks\railwaysimulator\train.cpp
+
+1796380766 source:c:\users\user\documents\lpu\labs\codeblocks\railwaysimulator\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<iomanip>
+	<cstdlib>
+	<ctime>
+	<limits>
+	<algorithm>
+	<fstream>
+
